@@ -1,0 +1,104 @@
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <title>Meraj Mobile Repair</title>
+  <style>
+    body {
+      margin:0; padding:0;
+      font-family: Arial, sans-serif;
+      background:#f2f8ff;
+    }
+
+    header {
+      background:#004aad;
+      color:white;
+      text-align:center;
+      padding:40px 20px;
+      opacity:0;
+      transform:translateY(-30px);
+      animation: fadeIn 1.5s ease forwards;
+    }
+
+    header h1 { margin:0; font-size:36px; }
+    header p { margin:5px 0 0; font-size:18px; }
+
+    @keyframes fadeIn {
+      to { opacity:1; transform:translateY(0); }
+    }
+
+    .btn {
+      display:inline-block;
+      background:#ff6600;
+      color:white;
+      padding:12px 25px;
+      border-radius:8px;
+      margin-top:15px;
+      text-decoration:none;
+      font-size:18px;
+      transition:transform 0.2s ease, box-shadow 0.2s ease;
+    }
+    .btn:hover {
+      transform:translateY(-5px) scale(1.05);
+      box-shadow:0 10px 20px rgba(0,0,0,0.2);
+    }
+
+    section {
+      padding:40px 20px;
+      text-align:center;
+    }
+
+    .service {
+      background:White;
+      margin:15px auto;
+      padding:20px;
+      max-width:500px;
+      border-radius:12px;
+      box-shadow:0 6px 16px rgba(0,0,0,0.1);
+      animation:bounce 1s ease;
+    }
+
+    @keyframes bounce {
+      0% { transform:translateY(20px); opacity:0; }
+      100% { transform:translateY(0); opacity:1; }
+    }
+
+    footer {
+      background:#4444;
+      color:Blue;
+      text-align:center;
+      padding:15px;
+      margin-top:30px;
+    }
+  </style>
+</head>
+<body>
+
+  <header>
+    <h1>Meraj Ali Mobile Repair</h1>
+    <p>Fast • Affordable • Trusted Service</p>
+    <a href="#contact" class="btn">Contact Now</a>
+  </header>
+
+  <section>
+    <h2>Our Services</h2>
+    <div class="service">📱 Screen Replacement</div>
+    <div class="service">🔋 Battery No Change</div>
+    <div class="service">⚡ Charging Port Repair</div>
+    <div class="service">💾 Software Installation</div>
+  </section>
+
+  <section id="contact">
+    <h2>Contact Us</h2>
+    <p>📍 Address: oshiwara Anand Nagar Maga sunni Madina masjid Mumbai</p>
+    <p>📞 Phone: +91 9167877950</p>
+    <a href="tel:+919167877950" class="btn">Call Now</a>
+  </section>
+
+  <footer>
+    © 2025 Meraj Mobile Repair. All Rights Reserved.
+  </footer>
+
+</body>
+</html>
